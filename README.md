@@ -50,10 +50,12 @@ Join [our Discord server](https://discord.gg/nvfjVJ4Svh) to participate in issue
 
 Please read [Getting involved with Ladybird](Documentation/GettingStartedContributing.md) if you're new to Ladybird and want to help.
 
+For accessibility work, read the [accessibility guide](ACCESSIBILITY.md). For sensitive reports, follow the [security policy](SECURITY.md) before posting details publicly.
+
 Before opening an issue, please see the [issue policy](CONTRIBUTING.md#issue-policy) and the [detailed issue-reporting guidelines](ISSUES.md).
 
 The project participation guidelines can be found in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## License
 
-Ladybird is licensed under a 2-clause BSD license.
+Ladybird is licensed under the [2-clause BSD license](LICENSE).
